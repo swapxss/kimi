@@ -1,0 +1,25 @@
+{
+  "name": "agent-console-hub",
+  "description": "面向多智能体协同研发、实时额度统筹与多模态交付品控的零外部依赖中枢",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "version": "0.13.6",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "setup": "node scripts/run-node22.mjs scripts/setup.mjs --init",
+    "doctor": "node scripts/run-node22.mjs scripts/setup.mjs --check",
+    "demo": "node scripts/run-node22.mjs scripts/demo-walkthrough.mjs",
+    "mcp": "node scripts/run-node22.mjs scripts/mcp-server.mjs",
+    "start": "node scripts/run-node22.mjs src/server.mjs",
+    "test": "node scripts/run-node22.mjs --test test/*.test.mjs",
+    "smoke": "node scripts/run-node22.mjs scripts/smoke-gate.mjs",
+    "audit:public": "node scripts/run-node22.mjs scripts/audit-public-history.mjs",
+    "oss:sync": "node scripts/run-node22.mjs scripts/oss-sync.mjs",
+    "release:check": "node scripts/run-node22.mjs scripts/release-sync.mjs --check",
+    "release:sync": "node scripts/run-node22.mjs scripts/release-sync.mjs",
+    "release:promote-oss": "node scripts/run-node22.mjs scripts/release-sync.mjs --promote-oss"
+  }
+}
