@@ -1,7 +1,7 @@
 # Agent Console
 
 [![Version](https://img.shields.io/badge/version-v0.13.6-10b981)](./android/app/build.gradle.kts)
-[![CI](https://github.com/wgytcdx/agent-console-oss/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/wgytcdx/agent-console-oss/actions/workflows/ci.yml)
+[![CI](https://github.com/swapxss/kimi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/swapxss/kimi/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Runtime](https://img.shields.io/badge/Hub-Node.js%2022%20%2B%20SQLite%20WAL-2563eb)](./hub)
 [![Android](https://img.shields.io/badge/Android-Jetpack%20Compose%20(minSdk%2026)-3ddc84)](./android)
@@ -125,7 +125,7 @@
 只需本机装有 **Node.js `>= 22.13` 与 Git**，克隆后无需配置任何网关、通知或大模型密钥，即可在隔离临时目录中跑通一次完整的「双盲方案 → 虚假零改动拦截 → 隔离 Git Worktree 修复 → 只读审查 → 单测门禁自动合入 `main`」闭环：
 
 ```bash
-git clone https://github.com/wgytcdx/agent-console-oss.git && cd agent-console-oss
+git clone https://github.com/swapxss/kimi.git && cd kimi
 
 # 自动走完 5 步交付门禁闭环并打印验证结果（约 3 秒，不影响本机任何现有配置）
 npm --prefix hub run demo

@@ -147,8 +147,8 @@ export function syncOssRepository({
   if (!fs.existsSync(path.join(targetRoot, '.git'))) {
     gitDst(['init', '-b', 'main'])
   }
-  gitDst(['config', 'user.name', 'wgytcdx'])
-  gitDst(['config', 'user.email', 'wgytcdx@users.noreply.github.com'])
+  gitDst(['config', 'user.name', 'swapxss'])
+  gitDst(['config', 'user.email', '366229246+swapxss@users.noreply.github.com'])
   installOssReadonlyHook(targetRoot)
 
   // If pushing to remote origin/main, fetch & integrate any remote-only baseline commits forward-only so push stays fast-forward
@@ -173,8 +173,8 @@ export function syncOssRepository({
             gitDst(['merge', '--ff-only', 'origin/main'], {AGENT_CONSOLE_OSS_SYNC: '1'})
           } else {
             gitDst([
-              '-c', 'user.name=wgytcdx',
-              '-c', 'user.email=wgytcdx@users.noreply.github.com',
+              '-c', 'user.name=swapxss',
+              '-c', 'user.email=366229246+swapxss@users.noreply.github.com',
               'merge', '-s', 'ours', '--no-edit', 'origin/main'
             ], {AGENT_CONSOLE_OSS_SYNC: '1'})
           }
@@ -225,8 +225,8 @@ export function syncOssRepository({
     const status = gitDst(['status', '--porcelain']).trim()
     if (status) {
       gitDst([
-        '-c', 'user.name=wgytcdx',
-        '-c', 'user.email=wgytcdx@users.noreply.github.com',
+        '-c', 'user.name=swapxss',
+        '-c', 'user.email=366229246+swapxss@users.noreply.github.com',
         'commit',
         '-m', `chore(oss): sync v${pkg.version || '0.12.1'} open-source release edition`
       ], {AGENT_CONSOLE_OSS_SYNC: '1'})

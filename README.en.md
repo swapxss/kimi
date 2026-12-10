@@ -1,7 +1,7 @@
 # Agent Console
 
 [![Version](https://img.shields.io/badge/version-v0.13.6-10b981)](./android/app/build.gradle.kts)
-[![CI](https://github.com/wgytcdx/agent-console-oss/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/wgytcdx/agent-console-oss/actions/workflows/ci.yml)
+[![CI](https://github.com/swapxss/kimi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/swapxss/kimi/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Runtime](https://img.shields.io/badge/Hub-Node.js%2022%20%2B%20SQLite%20WAL-2563eb)](./hub)
 [![Android](https://img.shields.io/badge/Android-Jetpack%20Compose%20(minSdk%2026)-3ddc84)](./android)
@@ -125,7 +125,7 @@ All peripheral integrations are optional. **A minimal setup requires only Node.j
 With only **Node.js `>= 22.13` and Git** installed, you can run a self-contained end-to-end task (`blind A/B plan → empty-diff rejection → isolated Git Worktree fix → read-only diff review → worktree test gate & merge to main`) in ~3 seconds inside a temporary directory without configuring any gateway, webhook, or API key:
 
 ```bash
-git clone https://github.com/wgytcdx/agent-console-oss.git && cd agent-console-oss
+git clone https://github.com/swapxss/kimi.git && cd kimi
 
 # Run the 5-step verified delivery loop in an isolated temp workspace (~3s)
 npm --prefix hub run demo
